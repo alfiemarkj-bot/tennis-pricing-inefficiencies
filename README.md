@@ -1,12 +1,7 @@
-![GitHub stars](https://img.shields.io/github/stars/alfiemarkj-bot/tennis-pricing-inefficiencies)
-![GitHub forks](https://img.shields.io/github/forks/alfiemarkj-bot/tennis-pricing-inefficiencies)
 
 ## Calibration Comparison
 
 ![Calibration Plot](outputs/figures/calibration_model.png)
-
-
-# Analyzing Pricing Inefficiencies in Professional Tennis Match Odds
 
 
 # Analyzing Pricing Inefficiencies in Professional Tennis Match Odds
